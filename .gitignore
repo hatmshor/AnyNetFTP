@@ -13,3 +13,4 @@ captures/
 *.apks
 *.keystore
 *.jks
+!releases/*.apk
