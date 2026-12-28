@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two opposing transfer arrows inside a rounded frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,42h30v-6l12,9l-12,9v-6H34V42z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M74,66H44v6l-12,-9l12,-9v6h30V66z" />
+</vector>

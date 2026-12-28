@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnyNetFTP</string>
+    <string name="subtitle">واي فاي • هوت سبوت • USB • مثبّت شامل</string>
+    <string name="lang_toggle">EN</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_share">مشاركة</string>
+    <string name="nav_install">تثبيت</string>
+    <string name="nav_ftp">سيرفر FTP</string>
+
+    <!-- Share Hub -->
+    <string name="share_this_app">مشاركة تطبيق AnyNetFTP</string>
+    <string name="share_this_app_sub">ابعت التطبيق نفسه لهاتف تاني فوراً</string>
+    <string name="send_files">إرسال</string>
+    <string name="receive_files">استلام</string>
+    <string name="cat_apps">تطبيقات وألعاب</string>
+    <string name="cat_images">صور</string>
+    <string name="cat_videos">فيديو</string>
+    <string name="cat_audio">صوت</string>
+    <string name="cat_files">ملفات</string>
+    <string name="pick_more_files">اختر ملفات</string>
+    <string name="selected_summary">محدد: %1$d • %2$s</string>
+    <string name="clear_selection">مسح</string>
+    <string name="split_apk_badge">حزمة Split</string>
+    <string name="loading_items">جاري التحميل…</string>
+    <string name="no_items_found">لا توجد عناصر هنا.</string>
+    <string name="permission_media_needed">امنح صلاحية الوسائط لعرض الصور والفيديوهات والصوتيات.</string>
+    <string name="grant_permission">منح الصلاحية</string>
+    <string name="search_apps_hint">ابحث عن تطبيق أو لعبة…</string>
+    <string name="show_system_apps">تطبيقات النظام</string>
+
+    <!-- Share Session / Send -->
+    <string name="send_title">إرسال الملفات المختارة</string>
+    <string name="mode_wifi">نفس الواي فاي</string>
+    <string name="mode_hotspot">هوت سبوت (QR)</string>
+    <string name="mode_usb">USB / شبكة نشطة</string>
+    <string name="starting_hotspot">جاري تشغيل نقطة الاتصال…</string>
+    <string name="hotspot_active">نقطة الاتصال جاهزة</string>
+    <string name="hotspot_failed">تعذر تشغيل الهوت سبوت تلقائياً (%1$s). شغّل الهوت سبوت أو USB Tethering يدوياً وستظهر الروابط فوراً بالأسفل.</string>
+    <string name="step_1_wifi_qr">الخطوة 1: الاتصال بالهوت سبوت (امسح QR الواي فاي)</string>
+    <string name="step_2_share_qr">الخطوة 2: استلام الملفات (متصفح، التطبيق، أو FTP)</string>
+    <string name="wifi_ssid_label">الشبكة: %1$s</string>
+    <string name="wifi_pass_label">كلمة المرور: %1$s</string>
+    <string name="open_in_browser_hint">لو الجهاز التاني معندوش التطبيق: يمسح QR الخطوة 2 بالكاميرا العادية وينزل الملفات من المتصفح فوراً — أو ينسخ رابط FTP.</string>
+    <string name="stop_sharing">إيقاف المشاركة</string>
+    <string name="preparing_bundles">جاري تجهيز حزم التطبيقات المقسمة…</string>
+    <string name="share_queue_count">%1$d عنصر جاهز للمشاركة</string>
+    <string name="copy_ftp_link">نسخ FTP</string>
+    <string name="copy_http_link">نسخ الرابط</string>
+    <string name="system_share">مشاركة النظام</string>
+
+    <!-- Receive -->
+    <string name="receive_title">استلام الملفات</string>
+    <string name="scan_qr_btn">مسح كود QR</string>
+    <string name="nearby_devices">الأجهزة القريبة على الواي فاي</string>
+    <string name="searching_devices">جاري البحث عن مُرسِل على نفس الشبكة…</string>
+    <string name="manual_url_hint">أو اكتب رابط المُرسِل (http://ip:port)</string>
+    <string name="connect_btn">اتصال</string>
+    <string name="download_all">تنزيل الكل</string>
+    <string name="download_item">تنزيل</string>
+    <string name="install_item">تثبيت</string>
+    <string name="saved_to">تم الحفظ في: %1$s</string>
+    <string name="downloading_progress">جاري تنزيل %1$s (%2$d%%)</string>
+    <string name="download_complete">تم تنزيل جميع الملفات!</string>
+    <string name="join_wifi_prompt">تم مسح شبكة: %1$s\nجاري الاتصال…</string>
+    <string name="qr_scanner_hint">وجّه الكاميرا إلى كود QR الخاص بـ AnyNetFTP أو الواي فاي</string>
+    <string name="camera_permission_needed">صلاحية الكاميرا مطلوبة لمسح كود QR.</string>
+
+    <!-- Universal Installer -->
+    <string name="installer_title">المثبّت الشامل</string>
+    <string name="installer_subtitle">تثبيت .apk و .apks و .xapk و .apkm والحزم المقسمة</string>
+    <string name="pick_package_btn">اختر حزمة (.apk / .xapk / .apks / .apkm)</string>
+    <string name="recent_packages">الحزم المستلمة والمنزلة</string>
+    <string name="install_now">تثبيت الآن</string>
+    <string name="installing">جاري التثبيت…</string>
+    <string name="install_success">تم التثبيت بنجاح!</string>
+    <string name="open_app">فتح التطبيق</string>
+    <string name="install_unknown_permission">اسمح بتثبيت التطبيقات من هذا المصدر للمتابعة.</string>
+    <string name="package_details_format">الحزمة: %1$s\nالإصدار: %2$s\nأجزاء التثبيت: %3$d (%4$s)\nملفات OBB: %5$d</string>
+    <string name="abi_filter_note">تم اختيار الأجزاء المتوافقة مع معالج جهازك: %1$s</string>
+    <string name="obb_extracted_note">تم استخراج %1$d ملف OBB.</string>
+    <string name="obb_restricted_note">ملاحظة: أندرويد 11+ يمنع الكتابة المباشرة في /Android/obb. لو اللعبة تحتاج OBB انسخه عبر USB.</string>
+    <string name="play_store_note">معلومة: التطبيقات المقسمة من متجر Play بتتجمع وتُثبّت أوتوماتيك هنا. لكن لو تطبيق محمي بـ Google PairIP / Play Integrity قد يطلب عند الفتح تثبيته من المتجر.</string>
+    <string name="no_recent_packages">لا توجد ملفات APK/XAPK/APKS/APKM في Downloads/AnyNetFTP بعد.</string>
+    <string name="err_invalid_bundle">هذا الملف لا يحتوي على ملفات APK صالحة.</string>
+    <string name="err_install_conflict">تعارض توقيع: نفس التطبيق مثبت بتوقيع مختلف. احذف النسخة القديمة أولاً ثم أعد التثبيت.</string>
+    <string name="err_install_incompatible">غير متوافق: معمارية المعالج (ABI) أو إصدار أندرويد لا يطابق جهازك.</string>
+    <string name="err_install_missing_split">ملف Split ناقص. أعد إرسال التطبيق من AnyNetFTP كحزمة .apks كاملة.</string>
+    <string name="err_install_storage">لا توجد مساحة تخزين كافية لتثبيت التطبيق.</string>
+    <string name="err_install_blocked">تم حظر التثبيت بواسطة أمان الجهاز أو Play Protect.</string>
+    <string name="err_install_aborted">تم إلغاء التثبيت.</string>
+    <string name="err_install_generic">فشل التثبيت: %1$s</string>
+
+    <!-- FTP Server -->
+    <string name="ftp_subtitle">FTP ويب بدون اشتراط الواي فاي (هوت سبوت • USB • واي فاي)</string>
+    <string name="server_stopped">متوقف</string>
+    <string name="server_running">يعمل الآن</string>
+    <string name="start_server">تشغيل السيرفر</string>
+    <string name="stop_server">إيقاف السيرفر</string>
+    <string name="active_connections">الاتصالات النشطة: %1$d</string>
+    <string name="all_networks_label">0.0.0.0 (كل الشبكات)</string>
+    <string name="active_networks">الشبكات المتاحة للاتصال</string>
+    <string name="refresh">تحديث</string>
+    <string name="no_networks_hint">السيرفر يعمل ويستمع على كل الشبكات (0.0.0.0).\nفعّل نقطة الاتصال (Hotspot) أو وصل كابل USB وفعّل USB Tethering أو اتصل بواي فاي ليظهر الرابط هنا فوراً.\n\nالعناوين الشائعة عند عدم الظهور التلقائي:\n• Hotspot: 192.168.43.1\n• USB Tethering: 192.168.42.129</string>
+    <string name="grant_storage">منح صلاحية الوصول للملفات</string>
+    <string name="storage_banner_text">لمشاركة كل ملفات الهاتف (Downloads / DCIM / إلخ) امنح التطبيق صلاحية الوصول للملفات.</string>
+    <string name="settings_title">إعدادات السيرفر</string>
+    <string name="shared_folder_hint">المجلد المشارك</string>
+    <string name="phone_storage">ذاكرة الهاتف</string>
+    <string name="app_folder">مجلد التطبيق</string>
+    <string name="ftp_port_hint">منفذ FTP</string>
+    <string name="http_port_hint">منفذ الويب HTTP</string>
+    <string name="enable_http_switch">تفعيل واجهة المتصفح (HTTP) بجانب FTP</string>
+    <string name="anonymous_switch">دخول مجهول (بدون اسم مستخدم وكلمة مرور)</string>
+    <string name="username_hint">اسم المستخدم</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="readonly_switch">وضع القراءة فقط (منع الرفع والحذف)</string>
+    <string name="restart_hint">ملاحظة: لو غيّرت الإعدادات والسيرفر شغّال، اضغط إيقاف ثم تشغيل لتطبيقها.</string>
+    <string name="logs_title">سجل النشاط</string>
+    <string name="no_activity">لا يوجد نشاط بعد.</string>
+    <string name="clear_logs">مسح</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="qr_code">QR</string>
+    <string name="close">إغلاق</string>
+    <string name="ftp_link_label">رابط FTP</string>
+    <string name="http_link_label">رابط المتصفح (Web UI)</string>
+    <string name="net_hotspot">نقطة اتصال (Hotspot)</string>
+    <string name="net_usb">مشاركة USB (Tethering)</string>
+    <string name="net_wifi">واي فاي (Wi-Fi)</string>
+    <string name="net_ethernet">كابل شبكة (Ethernet)</string>
+    <string name="net_bluetooth">ربط بلوتوث (PAN)</string>
+    <string name="net_vpn">شبكة خاصة (VPN)</string>
+    <string name="net_other">شبكة محلية</string>
+    <string name="folder_access_error">تعذر الوصول إلى المجلد المحدد، تأكد من الصلاحية</string>
+    <string name="service_notif_title">سيرفر AnyNetFTP يعمل</string>
+    <string name="service_notif_stop">إيقاف</string>
+    <string name="dedication_father">رحم الله أبي</string>
+
+    <!-- Folder Sharing & Quick Share -->
+    <string name="pick_folder">اختر مجلد</string>
+    <string name="folder_badge">مجلد</string>
+    <string name="preparing_folder">جاري تجهيز المجلد (%1$s)…</string>
+    <string name="send_via_quick_share">Quick Share</string>
+    <string name="quick_share_hint">الملفات المستلمة عبر Quick Share الخاص بالهاتف تُحفظ في Downloads/Quick Share. اضغط بالأسفل لتصفحها أو تثبيتها.</string>
+    <string name="quick_share_recent">مستلم عبر Quick Share</string>
+    <string name="quick_share_empty">لا توجد ملفات في Downloads/Quick Share بعد.</string>
+    <string name="quick_share_not_found">تعذر فتح Quick Share مباشرة — تم فتح قائمة المشاركة.</string>
+    <string name="folder_summary_format">%1$d ملف • %2$s</string>
+</resources>

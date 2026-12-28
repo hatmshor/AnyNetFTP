@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnyNetFTP</string>
+    <string name="subtitle">Wi-Fi • Hotspot • USB Tethering • Universal Installer</string>
+    <string name="lang_toggle">عربي</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_share">Share</string>
+    <string name="nav_install">Install</string>
+    <string name="nav_ftp">FTP Server</string>
+
+    <!-- Share Hub -->
+    <string name="share_this_app">Share AnyNetFTP</string>
+    <string name="share_this_app_sub">Send this app to another phone</string>
+    <string name="send_files">Send</string>
+    <string name="receive_files">Receive</string>
+    <string name="cat_apps">Apps &amp; Games</string>
+    <string name="cat_images">Photos</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_files">Files</string>
+    <string name="pick_more_files">Pick Files</string>
+    <string name="selected_summary">%1$d selected • %2$s</string>
+    <string name="clear_selection">Clear</string>
+    <string name="split_apk_badge">Split Bundle</string>
+    <string name="loading_items">Loading items…</string>
+    <string name="no_items_found">No items found here.</string>
+    <string name="permission_media_needed">Grant media permission to browse photos, videos, and audio.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="search_apps_hint">Search apps or games…</string>
+    <string name="show_system_apps">System apps</string>
+
+    <!-- Share Session / Send -->
+    <string name="send_title">Send Selected Items</string>
+    <string name="mode_wifi">Same Wi-Fi / LAN</string>
+    <string name="mode_hotspot">Hotspot (QR)</string>
+    <string name="mode_usb">USB / Active Net</string>
+    <string name="starting_hotspot">Starting local hotspot…</string>
+    <string name="hotspot_active">Hotspot Ready</string>
+    <string name="hotspot_failed">Could not start local hotspot automatically (%1$s). Enable your phone Hotspot or USB Tethering manually — active links appear below.</string>
+    <string name="step_1_wifi_qr">Step 1: Connect to Hotspot (Scan Wi-Fi QR)</string>
+    <string name="step_2_share_qr">Step 2: Receive Files (Browser, App, or FTP)</string>
+    <string name="wifi_ssid_label">Network: %1$s</string>
+    <string name="wifi_pass_label">Password: %1$s</string>
+    <string name="open_in_browser_hint">If the other phone doesn\'t have AnyNetFTP: scan Step 2 QR with the normal camera to download directly in the browser — or copy the FTP link below.</string>
+    <string name="stop_sharing">Stop Sharing</string>
+    <string name="preparing_bundles">Preparing split app bundles…</string>
+    <string name="share_queue_count">%1$d item(s) ready to share</string>
+    <string name="copy_ftp_link">Copy FTP</string>
+    <string name="copy_http_link">Copy Link</string>
+    <string name="system_share">System Share</string>
+
+    <!-- Receive -->
+    <string name="receive_title">Receive Files</string>
+    <string name="scan_qr_btn">Scan QR Code</string>
+    <string name="nearby_devices">Nearby Devices on Wi-Fi</string>
+    <string name="searching_devices">Listening for senders on the same network…</string>
+    <string name="manual_url_hint">Or enter sender link (http://ip:port)</string>
+    <string name="connect_btn">Connect</string>
+    <string name="download_all">Download All</string>
+    <string name="download_item">Download</string>
+    <string name="install_item">Install</string>
+    <string name="saved_to">Saved to: %1$s</string>
+    <string name="downloading_progress">Downloading %1$s (%2$d%%)</string>
+    <string name="download_complete">All files downloaded!</string>
+    <string name="join_wifi_prompt">Wi-Fi QR scanned: %1$s\nConnecting…</string>
+    <string name="qr_scanner_hint">Point camera at AnyNetFTP QR or Wi-Fi QR</string>
+    <string name="camera_permission_needed">Camera permission is required to scan QR codes.</string>
+
+    <!-- Universal Installer -->
+    <string name="installer_title">Universal Installer</string>
+    <string name="installer_subtitle">Install .apk, .apks, .xapk, .apkm &amp; split bundles</string>
+    <string name="pick_package_btn">Pick Package (.apk / .xapk / .apks / .apkm)</string>
+    <string name="recent_packages">Received &amp; Downloaded Packages</string>
+    <string name="install_now">Install Now</string>
+    <string name="installing">Installing…</string>
+    <string name="install_success">Installed successfully!</string>
+    <string name="open_app">Open App</string>
+    <string name="install_unknown_permission">Allow installing unknown apps to continue.</string>
+    <string name="package_details_format">Package: %1$s\nVersion: %2$s\nSplits to install: %3$d (%4$s)\nOBB files: %5$d</string>
+    <string name="abi_filter_note">Smart ABI filter selected splits matching: %1$s</string>
+    <string name="obb_extracted_note">Extracted %1$d OBB file(s).</string>
+    <string name="obb_restricted_note">Note: Android 11+ restricts writing directly to /Android/obb. If the game needs OBB data, copy it via USB/PC.</string>
+    <string name="play_store_note">Tip: Split bundles from Play Store are handled automatically. However, apps protected with Google PairIP/Play Integrity DRM may still ask to install from Google Play when opened.</string>
+    <string name="no_recent_packages">No APK/XAPK/APKS/APKM files in Downloads/AnyNetFTP yet.</string>
+    <string name="err_invalid_bundle">This archive does not contain valid APK files.</string>
+    <string name="err_install_conflict">Signature conflict: an app with a different signature is already installed. Uninstall it first, then retry.</string>
+    <string name="err_install_incompatible">Incompatible package: CPU architecture (ABI) or Android version does not match this device.</string>
+    <string name="err_install_missing_split">Missing split APK component. Share the app again from AnyNetFTP as a full .apks bundle.</string>
+    <string name="err_install_storage">Not enough storage space to install this app.</string>
+    <string name="err_install_blocked">Blocked by device security or Play Protect.</string>
+    <string name="err_install_aborted">Installation was cancelled.</string>
+    <string name="err_install_generic">Installation failed: %1$s</string>
+
+    <!-- FTP Server (v1 preserved & localized) -->
+    <string name="ftp_subtitle">FTP &amp; Web UI over Wi-Fi, Hotspot, or USB Tethering</string>
+    <string name="server_stopped">Stopped</string>
+    <string name="server_running">Running</string>
+    <string name="start_server">Start Server</string>
+    <string name="stop_server">Stop Server</string>
+    <string name="active_connections">Active connections: %1$d</string>
+    <string name="all_networks_label">0.0.0.0 (All Networks)</string>
+    <string name="active_networks">Active Network Addresses</string>
+    <string name="refresh">Refresh</string>
+    <string name="no_networks_hint">Server listens on all networks (0.0.0.0).\nEnable Hotspot, connect USB Tethering, or join Wi-Fi to see reachable addresses here.\n\nCommon defaults:\n• Hotspot: 192.168.43.1\n• USB Tethering: 192.168.42.129</string>
+    <string name="grant_storage">Grant All Files Access</string>
+    <string name="storage_banner_text">Grant All Files Access to share full phone storage (Downloads / DCIM / etc.).</string>
+    <string name="settings_title">Server Settings</string>
+    <string name="shared_folder_hint">Shared Folder</string>
+    <string name="phone_storage">Phone Storage</string>
+    <string name="app_folder">App Folder</string>
+    <string name="ftp_port_hint">FTP Port</string>
+    <string name="http_port_hint">HTTP Port</string>
+    <string name="enable_http_switch">Enable Browser Web UI (HTTP) alongside FTP</string>
+    <string name="anonymous_switch">Anonymous login (no username/password)</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="readonly_switch">Read-only mode (block upload/delete)</string>
+    <string name="restart_hint">Note: If you change settings while running, stop and start the server to apply.</string>
+    <string name="logs_title">Activity Log</string>
+    <string name="no_activity">No activity yet.</string>
+    <string name="clear_logs">Clear</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="qr_code">QR</string>
+    <string name="close">Close</string>
+    <string name="ftp_link_label">FTP Link</string>
+    <string name="http_link_label">Browser Link (Web UI)</string>
+    <string name="net_hotspot">Hotspot</string>
+    <string name="net_usb">USB Tethering</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_bluetooth">Bluetooth PAN</string>
+    <string name="net_vpn">VPN</string>
+    <string name="net_other">Local Network</string>
+    <string name="folder_access_error">Cannot access selected folder. Check storage permission.</string>
+    <string name="service_notif_title">AnyNetFTP Server Running</string>
+    <string name="service_notif_stop">Stop</string>
+    <string name="dedication_father">رحم الله أبي</string>
+
+    <!-- Folder Sharing & Quick Share -->
+    <string name="pick_folder">Pick Folder</string>
+    <string name="folder_badge">Folder</string>
+    <string name="preparing_folder">Packing folder (%1$s)…</string>
+    <string name="send_via_quick_share">Quick Share</string>
+    <string name="quick_share_hint">Files received via system Quick Share are saved to Downloads/Quick Share. Tap below to browse or install them.</string>
+    <string name="quick_share_recent">Received via Quick Share</string>
+    <string name="quick_share_empty">No files found in Downloads/Quick Share yet.</string>
+    <string name="quick_share_not_found">Quick Share direct activity not found — opening system share sheet.</string>
+    <string name="folder_summary_format">%1$d file(s) • %2$s</string>
+</resources>
